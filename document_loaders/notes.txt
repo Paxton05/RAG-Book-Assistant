@@ -1,0 +1,56 @@
+Title: Correlation vs Covariance in Statistics
+
+Introduction
+
+In statistics and data science, understanding relationships between variables is extremely important. Two fundamental measures used to describe relationships between variables are Covariance and Correlation.
+
+Both covariance and correlation measure how two variables move together. However, they differ in scale, interpretation, and application.
+
+Section 1: Covariance
+
+Covariance measures the direction of the relationship between two variables.
+
+If two variables increase together, the covariance is positive.
+If one variable increases while the other decreases, the covariance is negative.
+
+Formula for Covariance:
+
+Cov(X,Y) = Σ (Xi - X̄)(Yi - Ȳ) / (n - 1)
+
+Where:
+Xi = individual value of variable X
+Yi = individual value of variable Y
+X̄ = mean of X
+Ȳ = mean of Y
+n = number of observations
+
+Interpretation:
+
+A positive covariance indicates that variables tend to move in the same direction.
+A negative covariance indicates that variables tend to move in opposite directions.
+A covariance close to zero suggests little or no linear relationship.
+
+Section 2: Correlation
+
+Correlation measures both the strength and direction of a relationship between two variables.
+
+Formula for Correlation:
+
+r = Cov(X,Y) / (σX × σY)
+
+Where:
+r = correlation coefficient
+Cov(X,Y) = covariance between X and Y
+σX = standard deviation of X
+σY = standard deviation of Y
+
+Properties of Correlation:
+
+1. Values range from -1 to +1.
+2. A value of +1 indicates a perfect positive relationship.
+3. A value of -1 indicates a perfect negative relationship.
+4. A value of 0 indicates no linear relationship.
+
+Conclusion
+
+Covariance and correlation are important statistical tools for understanding relationships between variables. Covariance indicates the direction of a relationship, while correlation provides both direction and strength in a standardized form.
